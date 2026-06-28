@@ -1,3 +1,6 @@
+#https://chatgpt.com/s/t_6a414161d22081918c956adfe282fb09
+
+
 class Solution(object):
     def myPow(self, x, n):
         """
